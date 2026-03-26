@@ -1,0 +1,16 @@
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\bin\Debug\net10.0-windows\Lixbox.exe
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\bin\Debug\net10.0-windows\Lixbox.deps.json
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\bin\Debug\net10.0-windows\Lixbox.runtimeconfig.json
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\bin\Debug\net10.0-windows\Lixbox.dll
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\bin\Debug\net10.0-windows\Lixbox.pdb
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\Lixbox.Form1.resources
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\Lixbox.csproj.GenerateResource.cache
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\Lixbox.GeneratedMSBuildEditorConfig.editorconfig
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\Lixbox.AssemblyInfoInputs.cache
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\Lixbox.AssemblyInfo.cs
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\Lixbox.csproj.CoreCompileInputs.cache
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\Lixbox.dll
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\refint\Lixbox.dll
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\Lixbox.pdb
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\Lixbox.genruntimeconfig.cache
+E:\Itec\I Parcial\Programacion\Lisbox\Lixbox\Lixbox\obj\Debug\net10.0-windows\ref\Lixbox.dll
